@@ -1,0 +1,11 @@
+This is view you can use in xml of Activity:
+
+    <lj.customswitchlibrary.ViewSwitch
+        android:id="@+id/vsMySwitch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:activeTextColor="@android:color/white"
+        app:currentActive="First"
+        app:firstText="First Page"
+        app:inActiveTextColor="#282950"
+        app:secondText="Second page"/>
